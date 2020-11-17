@@ -2,7 +2,7 @@
 
 **THIS WIKI IS NOT FINISHED AND MAY BE MISSING CRITICAL INFO**
 
-Here you will find info and what this program does and how it works.
+Here you will find info on what this program does and how it works.
 
 ## Imports
 ### Python Standard Libraries
